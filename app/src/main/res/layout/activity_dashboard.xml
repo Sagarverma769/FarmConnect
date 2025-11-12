@@ -1,0 +1,49 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:background="@drawable/img_1">
+
+    <TextView
+        android:text="Welcome to FarmConnect!"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#2196F3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+    <Button
+        android:id="@+id/uploadButton"
+        android:text=" Go to Buyer Dashboard"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#4CAF50"
+        android:textColor="@android:color/white"
+        android:textAllCaps="false"/>
+
+
+    <Button
+        android:id="@+id/buyerButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Go to Farmer Dashboard"
+        android:layout_gravity="center"
+        android:backgroundTint="#4CAF50"
+        android:textColor="@android:color/white"
+        android:textAllCaps="false"
+
+        android:layout_marginTop="20dp"/>
+    <Button
+        android:id="@+id/btnLogout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Logout"
+        android:layout_gravity="center"
+        android:backgroundTint="#ED6844"
+        android:textColor="@android:color/white"
+        android:textAllCaps="false"
+
+        android:layout_marginTop="20dp"/>
+
+</LinearLayout>

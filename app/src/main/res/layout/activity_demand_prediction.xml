@@ -1,0 +1,51 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".DemandPredictionActivity">
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="📊 Predict  Demand"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:padding="10dp" />
+    <EditText
+        android:id="@+id/monthInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Month (1–12)"
+        android:inputType="number"
+        android:textColor="#1B1919"
+        android:layout_marginTop="50dp"
+        android:backgroundTint="#FFFFFF" />
+
+    <Button
+        android:id="@+id/predictButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Predict Demand"
+        android:backgroundTint="#4CAF50"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="8dp" />
+
+    <TextView
+        android:id="@+id/resultView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#121111"
+        android:textSize="18sp"
+        android:text="📊 Result will appear here"
+        android:layout_marginTop="8dp" />
+
+    <com.github.mikephil.charting.charts.LineChart
+        android:id="@+id/demandChart"
+        android:layout_width="match_parent"
+        android:layout_height="350dp"
+        android:layout_marginTop="16dp" />
+
+</LinearLayout>

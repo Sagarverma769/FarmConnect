@@ -1,0 +1,76 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/img"
+    >
+
+    <TextView
+        android:id="@+id/highDemandCrop"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:textColor="@color/white"
+        android:text="High-Demand Crop for Next Month: Calculating..."
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+
+    <Button
+        android:id="@+id/uploadProductBtn"
+        android:text="Upload Product"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#4CAF50"
+        android:textColor="@android:color/white"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/myProductsBtn"
+        android:text="My Products"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#73FA54"
+        android:textColor="@android:color/white"
+        android:layout_marginBottom="16dp"/>
+    <Button
+        android:id="@+id/viewRequestsBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📥 Buyer Requests"
+        android:backgroundTint="#77CC56"
+        android:textColor="@android:color/white"
+        android:layout_marginTop="16dp"/>
+    <Button
+        android:id="@+id/btnPredictDemand"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Predict Future Demand"
+        android:backgroundTint="#77CC56"
+        android:textColor="@android:color/white"
+        android:layout_margin="16dp" />
+
+
+
+    <Button
+        android:id="@+id/logoutBtn"
+        android:text="Logout"
+        android:layout_marginTop="40dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#E53935"
+        android:textColor="@android:color/white"/>
+
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/aiBtn"
+        android:text="Ask AI"
+        android:backgroundTint="#4CAF50"
+        android:textColor="@android:color/white"
+        android:layout_marginTop="20dp" />
+
+</LinearLayout>

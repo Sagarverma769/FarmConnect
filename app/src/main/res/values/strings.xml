@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">FarmConnect</string>
+    <string-array name="user_roles">
+        <item>Farmer</item>
+        <item>Buyer</item>
+    </string-array>
+
+</resources>
